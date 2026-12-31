@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/panth-sutaria">
     <img src="https://img.shields.io/badge/LinkedIn-panth--sutaria-0077B5?style=flat&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://panth0102.github.io/my-portfolio/">
+  <a href="https://panth0102.github.io/Portfolio-Website/">
     <img src="https://img.shields.io/badge/Portfolio-panth0102.github.io-blueviolet?style=flat&logo=google-chrome&logoColor=white"/>
   </a>
   <a href="mailto:panthsutaria30@gmail.com">
